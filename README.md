@@ -1,17 +1,12 @@
-# TGC Drawing Review (pilot)
+# Garrett Construction Portal (sample)
 
-Phase 0 prototype of the Garrett Construction drawing-review platform: open a set-vs-set review,
-decide on each finding (Agree / Not an issue / Needs info), and turn agreed findings into RFI drafts.
+Public sample of the all-jobs review portal: a grid of jobs against drawing review, takeoffs,
+standards, pricing and RFI drafts.
 
-- Live site: GitHub Pages from `main` (root).
-- Plain HTML, CSS and JavaScript. No build step: edit and push.
-- **Sample data only.** This repository and its site are public, so they never hold drawings,
-  real findings, pricing or people's decisions. Real reviews load after Microsoft sign-in, from
-  Garrett's SharePoint, in Phase 1.
-- Decisions in the prototype save in the viewer's browser (localStorage) only.
+- **Sample data only.** Every job, drawing, finding and price here is made up. This repository and
+  its site are public, so never add real drawings, findings, pricing, names or decisions.
+- What a visitor saves stays in their own browser (localStorage).
+- Plain HTML, CSS and JavaScript, served by GitHub Pages from `main`. No build step.
+- Real jobs are in the private portal, which only opens for people it is shared with.
 
-Rules: Claude prepares, a person decides. Nothing is sent to subcontractors, owners or architects
-from this site. Procore and Sage Intacct remain the systems of record.
-
-Files: `index.html` (shell), `assets/app.css`, `assets/app.js` (router and screens),
-`assets/data.js` (sample data).
+Claude prepares, a person decides. Nothing is sent from this site.
